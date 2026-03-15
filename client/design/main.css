@@ -1,0 +1,98 @@
+.page {
+    padding: 40px;
+    /* font-family: Arial; */
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.top-section {
+    display: flex;
+    align-items: flex-start;
+    /* border: 2px solid red; */
+    justify-content: space-around;
+    height: 300px;
+}
+
+.left-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+height: 100%;
+width: 350px;
+    border: 2px solid rgba(0, 0, 0, 0.11);
+
+    /* border: 1px solid yellowgreen; */
+
+}
+
+.left-panel p {
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.left-panel input {
+    display: flex;
+font-size: 1.1rem;
+    padding: 6px;
+    height: 40px;
+        border: 1px solid rgba(0, 0, 0, 0.37);
+        border-radius: 10px;
+
+}
+
+
+
+.left-panel button {
+    padding: 10px 15px;
+    border: none;
+    height: 50px;
+    background: #28a745;
+    color: rgb(20, 20, 20);
+    border-radius: 5px;
+    font-size: 1.1rem;
+}
+
+.download-btn {
+        padding: 10px 15px;
+    border: none;
+    height: 50px;
+    background: #2b7cff;
+    color: rgb(20, 20, 20);
+    border-radius: 5px;
+    font-size: 1.1rem;
+    position: relative;
+
+}
+
+.right-panel {
+    height: 100%;
+    /* border: 2px solid rgba(0, 0, 0, 0.11); */
+    width: 350px;
+    display: flex;
+    justify-content: center;
+}
+
+.preview_box h3{
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.preview_box_img {
+    width: 250px;
+    border-radius: 8px;
+    /* border: 2px solid black; */
+}
+
+.canvas-section {
+    margin-top: 40px;
+    height: 600px;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
